@@ -1,0 +1,27 @@
+.course{
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    width: 260px;
+    padding: 20px;
+    background-color: #fff;
+    margin: 50px auto;
+    transition: 0.3s;
+    border: 10px;
+   margin-left: 50px;
+   border:1px solid rgb(0, 0, 0);
+   
+}
+
+
+
+
+.course:hover{
+
+    transform: translateY(-15px);
+   
+
+}
+
+
+
